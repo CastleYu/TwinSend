@@ -10,3 +10,15 @@ and copies obtained under it remain usable on its terms.
 
 "BIShare" and the BIShare logo are trademarks of Cakra Budiman. The Apache
 License does not grant permission to use them; see TRADEMARKS.md.
+
+TwinSend
+This independent Windows and Android prototype uses the BIShare protocol
+library and adapts its transfer flow. The native clients and persistence
+layer in lite/ are new. The original BIShare source remains available in
+this repository. Its README and this notice have been updated for TwinSend.
+
+The transfer engine includes the LocalSend Rust core, distributed under
+the Apache License, Version 2.0. See lite/vendor/localsend/LICENSE and
+https://github.com/localsend/localsend/tree/c9c3e3fc01fbf96a835838b067a30f51787344bc/packages/core
+
+Neither upstream project publishes or endorses this prototype.

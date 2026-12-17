@@ -1,0 +1,8 @@
+/build/
+/engine/target/
+__pycache__/
+*.keystore
+*.p12
+*.pass
+*.jks
+*.idsig
